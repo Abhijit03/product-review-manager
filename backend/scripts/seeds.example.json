@@ -1,0 +1,11 @@
+{
+  "products": [
+    { "name": "Acme Widget", "description": "A high-quality widget for daily use.", "price": 19.99 },
+    { "name": "Gizmo Deluxe", "description": "Premium gizmo with extended features.", "price": 49.95 }
+  ],
+  "reviews": [
+    { "product_name": "Acme Widget", "user_name": "Alice", "rating": 5, "review_text": "Amazing widget! Highly recommend.", "status": "approved" },
+    { "product_name": "Acme Widget", "user_name": "Bob", "rating": 4, "review_text": "Works well for the price.", "status": "approved" },
+    { "product_name": "Gizmo Deluxe", "user_name": "Charlie", "rating": 3, "review_text": "Not bad, but expected more.", "status": "approved" }
+  ]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Review Manager</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Product Review Manager</h1>
+    </header>
+    <main>
+        <section id="product-list">
+            <h2>Products</h2>
+            <ul id="products"></ul>
+        </section>
+        <section id="review-section">
+            <h2>Submit a Review</h2>
+            <form id="review-form">
+                <input type="text" id="product-id" placeholder="Product ID" required>
+                <textarea id="review-text" placeholder="Write your review here..." required></textarea>
+                <button type="submit">Submit Review</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Product Review Manager</p>
+    </footer>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

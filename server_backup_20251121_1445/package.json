@@ -1,0 +1,9 @@
+{
+  "name": "product-review-manager-backup",
+  "version": "1.0.0",
+  "description": "Backup of previous server",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  }
+}
